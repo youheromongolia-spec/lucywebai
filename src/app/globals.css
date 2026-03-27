@@ -13,7 +13,6 @@
   --line-dark: rgba(23,32,25,0.12);
 }
 
-
 body {
   background: var(--ocean);
   color: var(--sand);
@@ -39,4 +38,14 @@ h1, h2, h3, h4, h5, h6 {
   border-width: 1px;
   border-style: solid;
   border-color: var(--line-dark);
+}
+
+.pattern-overlay {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image:
+    repeating-linear-gradient(0deg, #243949 0px, #243949 1px, transparent 1px, transparent 40px),
+    repeating-linear-gradient(90deg, #243949 0px, #243949 1px, transparent 1px, transparent 40px);
 }
