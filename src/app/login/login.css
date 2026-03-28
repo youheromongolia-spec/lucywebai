@@ -1,0 +1,116 @@
+.login-page {
+  background: var(--ocean);
+  color: var(--sand);
+}
+
+.login-lang-switch {
+  background: var(--cream);
+  border-radius: 999px;
+  padding: 4px 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.login-lang-button {
+  background: transparent;
+  color: var(--ocean);
+  border: none;
+  border-radius: 999px;
+  padding: 2px 12px;
+  font-weight: 400;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+
+.login-lang-button--active {
+  background: var(--ocean);
+  color: var(--sand);
+  font-weight: 600;
+}
+
+.login-title {
+  color: var(--sand);
+}
+
+.login-description {
+  color: var(--moss);
+}
+
+.login-form {
+  background: var(--sand);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.login-label {
+  color: var(--moss);
+}
+
+.login-input {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--warm-white);
+  color: var(--ocean);
+  padding: 10px 12px;
+  font-size: 15px;
+  transition: border-color 0.18s;
+}
+
+.login-input:focus {
+  border-color: var(--ocean);
+  outline: none;
+}
+
+.login-error {
+  color: var(--accent);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.login-checkbox {
+  accent-color: var(--moss);
+}
+
+.login-submit {
+  background: var(--ocean);
+  color: var(--sand);
+  border-radius: 999px;
+  padding: 14px 0;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  transition: background 0.18s;
+}
+
+.login-submit:hover {
+  background: var(--moss);
+}
+
+.login-link {
+  color: var(--moss);
+}
+/* --- Luxury Color System & Utility Classes --- */
+:root {
+  --ocean: #243949;
+  --ocean-soft: #2C3E50;
+  --moss: #4A5D4E;
+  --moss-soft: #6B7F6F;
+  --sand: #FDFCF8;
+  --sand-warm: #F5F0E8;
+  --ink: #172019;
+  --muted: #6F7C72;
+  --line: rgba(255,255,255,0.08);
+  --line-dark: rgba(23,32,25,0.12);
+}
+
+/* Typography */
+.font-serif { font-family: 'Cormorant Garamond', serif; }
+.font-sans  { font-family: 'Inter', system-ui, sans-serif; }
+
+/* Luxury principles */
+.border-minimal { border: 1px solid var(--line); }
+.bg-ocean { background-color: var(--ocean); }
+.bg-sand   { background-color: var(--sand); }
+.text-moss { color: var(--moss); }
+.text-sand { color: var(--sand); }

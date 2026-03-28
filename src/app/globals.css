@@ -1,3 +1,11 @@
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input:not([type]),
+textarea {
+  color: var(--ink);
+  background: var(--sand);
+}
 @import "tailwindcss";
 
 :root {
@@ -13,6 +21,7 @@
   --line-dark: rgba(23,32,25,0.12);
 }
 
+
 body {
   background: var(--ocean);
   color: var(--sand);
@@ -20,6 +29,54 @@ body {
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
   letter-spacing: 0.01em;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+.font-serif {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-sans {
+  font-family: 'Inter', 'Manrope', Arial, Helvetica, sans-serif;
+}
+
+.border-thin {
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--line);
+}
+
+.border-thin-dark {
+  border-width: 1px;
+  border-style: solid;
+  border-color: var(--line-dark);
+}
+
+.card {
+  background: var(--sand);
+  border-radius: 1rem;
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 8px 0 rgba(36,57,73,0.03);
+}
+
+.accent-moss {
+  color: var(--moss);
+}
+
+.accent-ocean {
+  color: var(--ocean);
+}
+
+.accent-sand {
+  color: var(--sand);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -46,6 +103,22 @@ h1, h2, h3, h4, h5, h6 {
   inset: 0;
   opacity: 0.03;
   background-image:
-    repeating-linear-gradient(0deg, #243949 0px, #243949 1px, transparent 1px, transparent 40px),
-    repeating-linear-gradient(90deg, #243949 0px, #243949 1px, transparent 1px, transparent 40px);
+    repeating-linear-gradient(0deg, var(--ocean) 0px, var(--ocean) 1px, transparent 1px, transparent 40px),
+    repeating-linear-gradient(90deg, var(--ocean) 0px, var(--ocean) 1px, transparent 1px, transparent 40px);
+}
+
+button {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  outline: none;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+  box-shadow: none;
 }

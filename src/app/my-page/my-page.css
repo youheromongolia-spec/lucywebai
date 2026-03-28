@@ -1,0 +1,15 @@
+/* My Page custom styles (from provided HTML) */
+:root {
+  /* Use global palette for consistency */
+  --cream: var(--sand-warm);
+  --warm-white: var(--sand);
+  --charcoal: var(--ink);
+  --muted: var(--muted);
+  --border: var(--line-dark);
+  --border-strong: var(--line);
+  --accent: var(--moss);
+  --accent-light: var(--moss-soft);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Inter', 'Manrope', Arial, Helvetica, sans-serif;
+}
+/* ...rest of the CSS from the <style> block... */

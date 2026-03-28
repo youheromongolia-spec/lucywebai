@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucy Gray R — Creative AI Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ocean: #243949;
+      --ocean-soft: #2C3E50;
+      --moss: #4A5D4E;
+      --moss-soft: #6B7F6F;
+      --sand: #FDFCF8;
+      --sand-warm: #F5F0E8;
+      --ink: #172019;
+      --muted: #6F7C72;
+      --line: rgba(255,255,255,0.08);
+    }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .font-serif { font-family: 'Cormorant Garamond', serif; }
+    .border-minimal { border: 1px solid var(--line); }
+  </style>
+</head>
+<body class="bg-[#243949] text-[#FDFCF8] overflow-x-hidden">
+
+  <!-- HEADER -->
+  <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent border-b border-white/10">
+    <div class="max-w-screen-2xl mx-auto px-8 py-6 flex items-center justify-between">
+      <div onclick="toggleSidebar()" class="cursor-pointer flex items-center gap-3">
+        <div class="w-6 h-px bg-white"></div>
+        <div class="w-6 h-px bg-white"></div>
+        <div class="w-6 h-px bg-white"></div>
+      </div>
+      <div class="font-serif text-2xl tracking-tight">Lucy Gray R</div>
+      <div class="text-xs tracking-widest text-[#6B7F6F]">Creative AI Studio</div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center relative bg-[#243949]">
+    <div class="max-w-5xl mx-auto px-8 pt-32">
+      <h1 class="font-serif text-[110px] leading-[0.9] tracking-[-4px] text-white">
+        Lucy Gray R
+      </h1>
+      <p class="font-serif text-5xl text-[#6B7F6F] mt-2">Creative AI Studio</p>
+      
+      <div class="max-w-lg mt-20">
+        <p class="text-lg leading-relaxed text-[#F5F0E8]">
+          Бид зүгээр нэг AI зураг үүсгэдэггүй.<br>
+          Брэндийнхээ мөн чанарыг ойлгож, түүнд тохирсон өндөр түвшний визуал систем бүтээдэг студи.
+        </p>
+        <a href="/shop" class="mt-12 inline-flex items-center gap-4 border border-white/60 hover:border-white px-10 py-6 text-sm tracking-[2px] transition-all">
+          VISUAL SYSTEMS ХАРАХ
+        </a>
+      </div>
+    </div>
+
+    <div class="absolute bottom-12 left-1/2 -translate-x-1/2 text-xs tracking-widest text-[#6B7F6F]">Scroll</div>
+  </section>
+
+  <!-- FULLSCREEN MASONRY GALLERY -->
+  <section class="bg-[#243949] py-12">
+    <div class="columns-2 md:columns-3 lg:columns-4 gap-4 px-4 max-w-screen-2xl mx-auto">
+      <!-- Repeat these image cards with real AI images in production -->
+      <div class="mb-4 break-inside-avoid group relative overflow-hidden border border-white/10">
+        <img src="https://picsum.photos/id/1015/800/1200" alt="Brand Visual" class="w-full transition-transform duration-700 group-hover:scale-[1.04]">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/60 opacity-0 group-hover:opacity-100 transition-all flex items-end p-6">
+          <div>
+            <p class="text-xs tracking-widest text-white/70">Brand Visual</p>
+            <p class="text-white text-sm">Organic Identity</p>
+          </div>
+        </div>
+      </div>
+      <!-- Add 11 more similar cards with different images and captions: Campaign AI, Organic Moodboard, Product Storytelling, Editorial AI etc. -->
+    </div>
+
+    <!-- Gallery Insert Text Block -->
+    <div class="max-w-3xl mx-auto text-center py-24 px-8 border-y border-white/10 mt-12">
+      <p class="font-serif text-4xl leading-tight text-[#F5F0E8]">
+        Lucy Gray R бол зүгээр AI зураг биш.<br>
+        Брэндийн хэл, өнгө, мэдрэмжийг дүрслэх дизайн ажил.
+      </p>
+      <p class="mt-8 text-[#6F7C72] text-sm">All Images On This Site Were Created Using AI.<br>
+      Гэхдээ чиглэл, амт, брэнд бодол нь хүний гараар бүтсэн.</p>
+    </div>
+  </section>
+
+  <!-- 3 PILLARS -->
+  <section class="bg-[#FDFCF8] text-[#172019] py-24">
+    <div class="max-w-screen-2xl mx-auto px-8 grid md:grid-cols-3 gap-8">
+      <div class="border border-[#172019]/10 p-10 hover:border-[#4A5D4E] transition-colors">
+        <h3 class="font-serif text-3xl">Brand Identity Visuals</h3>
+        <p class="mt-6 text-[#6F7C72]">Брэндийн мөн чанарыг илэрхийлсэн органик визуал систем.</p>
+      </div>
+      <div class="border border-[#172019]/10 p-10 hover:border-[#4A5D4E] transition-colors">
+        <h3 class="font-serif text-3xl">Campaign &amp; Content Systems</h3>
+        <p class="mt-6 text-[#6F7C72]">Нэг төрхтэй, урт хугацааны campaign imagery болон social content.</p>
+      </div>
+      <div class="border border-[#172019]/10 p-10 hover:border-[#4A5D4E] transition-colors">
+        <h3 class="font-serif text-3xl">AI Prompt Direction</h3>
+        <p class="mt-6 text-[#6F7C72]">Брэндэд тохирсон өндөр чанартай prompt систем.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP PREVIEW -->
+  <section class="py-24 bg-[#243949]">
+    <div class="max-w-screen-2xl mx-auto px-8">
+      <h2 class="font-serif text-5xl text-center mb-16">Shop Visual Systems</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Product Card 1 -->
+        <div class="bg-[#F5F0E8] text-[#172019] border border-[#172019]/10 overflow-hidden group">
+          <div class="h-80 bg-gray-200 flex items-center justify-center">
+            <span class="text-4xl text-[#4A5D4E]">Prompt Bundle</span>
+          </div>
+          <div class="p-8">
+            <h3 class="font-medium">Full AI Prompts Bundle</h3>
+            <p class="text-sm text-[#6F7C72] mt-2">140+ брэндэд зориулсан өндөр чанартай prompt цуглуулга</p>
+            <div class="mt-6 flex justify-between items-end">
+              <span class="text-xl">₮180,000</span>
+              <a href="#" class="text-xs border border-[#4A5D4E] px-6 py-3 hover:bg-[#4A5D4E] hover:text-white transition-all">Shop Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Add 2 more cards similarly -->
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK WITH US TEASER + WORKSHOP TEASER -->
+  <!-- (Similar clean sections with sand/ocean contrast) -->
+
+  <!-- FOOTER -->
+  <footer class="bg-[#243949] border-t border-white/10 py-20">
+    <div class="max-w-screen-2xl mx-auto px-8">
+      <div class="flex flex-col md:flex-row justify-between gap-16">
+        <div>
+          <div class="font-serif text-3xl">Lucy Gray R</div>
+          <div class="text-[#6B7F6F]">Creative AI Studio</div>
+          <p class="mt-8 text-sm max-w-xs text-[#6F7C72]">
+            Байгалиас санаа авч, технологиор бүтээнэ.<br>
+            All Images On This Site Were Created Using AI.
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-12 text-sm">
+          <div>
+            <a href="/shop" class="block hover:text-[#6B7F6F]">SHOP</a>
+            <a href="/workshop" class="block hover:text-[#6B7F6F] mt-3">AI Workshop</a>
+            <a href="/work-with-us" class="block hover:text-[#6B7F6F] mt-3">Work With Us</a>
+          </div>
+          <div>
+            <a href="/qa" class="block hover:text-[#6B7F6F]">Q&amp;A</a>
+            <a href="/my-page" class="block hover:text-[#6B7F6F] mt-3">My Page</a>
+          </div>
+          <div>
+            <p class="text-[#6F7C72]">Oonoo — Founder &amp; Creative Direction</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-xs text-center text-[#6F7C72] mt-24 border-t border-white/10 pt-8">
+        © 2026 Lucy Gray R • Privacy • Terms • Instagram
+      </div>
+    </div>
+  </footer>
+
+  <!-- SIDEBAR -->
+  <div id="sidebar" class="fixed inset-y-0 left-0 w-80 bg-[#243949] translate-x-[-100%] transition-transform duration-500 border-r border-white/10 z-[100] flex flex-col">
+    <!-- Sidebar content as described in document -->
+    <div class="p-10">
+      <div class="flex justify-between">
+        <div class="font-serif text-3xl text-white">Lucy Gray R</div>
+        <button onclick="toggleSidebar()" class="text-4xl text-white">✕</button>
+      </div>
+    </div>
+    <!-- Menu items for logged in / out states -->
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.toggle('translate-x-0');
+      document.body.style.overflow = sidebar.classList.contains('translate-x-0') ? 'hidden' : 'auto';
+    }
+
+    // Header scroll effect
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('header');
+      if (window.scrollY > 100) {
+        header.classList.add('bg-[#243949]', 'backdrop-blur-md');
+      } else {
+        header.classList.remove('bg-[#243949]', 'backdrop-blur-md');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* Workshop page custom styles (from provided HTML) */
+:root {
+  --cream: #F5F0E8;
+  --warm-white: #FAF8F4;
+  --charcoal: #1C1B19;
+  --muted: #7A7672;
+  --border: rgba(28,27,25,0.12);
+  --border-strong: rgba(28,27,25,0.22);
+  --accent: #B8956A;
+  --accent-light: #E8D9C4;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Jost', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--warm-white);
+  color: var(--charcoal);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ...rest of the CSS from the <style> block... */

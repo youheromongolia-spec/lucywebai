@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Lucy Gray R</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ocean: #243949; --moss: #4A5D4E; --sand: #FDFCF8; --line: rgba(255,255,255,0.08); }
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .font-serif { font-family: 'Cormorant Garamond', serif; }
+  </style>
+</head>
+<body class="bg-[#243949] text-[#FDFCF8] min-h-screen">
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50 bg-[#243949]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-screen-2xl mx-auto px-8 py-6 flex justify-between items-center">
+      <div onclick="toggleSidebar()" class="cursor-pointer flex gap-1.5">
+        <div class="w-5 h-px bg-white"></div><div class="w-5 h-px bg-white"></div><div class="w-5 h-px bg-white"></div>
+      </div>
+      <div class="font-serif text-2xl tracking-tight">Lucy Gray R</div>
+      <div class="text-xs tracking-widest text-[#6B7F6F]">SHOP</div>
+    </div>
+  </header>
+
+  <main class="pt-32 pb-24 max-w-screen-2xl mx-auto px-8">
+    <h1 class="font-serif text-7xl text-center mb-4">Visual Systems</h1>
+    <p class="text-center text-[#6B7F6F] text-lg">Брэндэд зориулсан өндөр түвшний AI визуал шийдлүүд</p>
+
+    <div class="flex flex-wrap gap-4 justify-center mt-16 mb-12 border-b border-white/10 pb-8">
+      <button class="px-6 py-3 text-sm tracking-widest border border-white/30 hover:border-white transition-all active">All</button>
+      <button class="px-6 py-3 text-sm tracking-widest border border-white/30 hover:border-white transition-all">Prompt Bundles</button>
+      <button class="px-6 py-3 text-sm tracking-widest border border-white/30 hover:border-white transition-all">Carousel Packs</button>
+      <button class="px-6 py-3 text-sm tracking-widest border border-white/30 hover:border-white transition-all">Ready Images</button>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <!-- Card 1 -->
+      <div class="bg-[#F5F0E8] text-[#172019] group border border-transparent hover:border-[#4A5D4E] transition-all overflow-hidden">
+        <div class="h-96 bg-gray-200 flex items-center justify-center">
+          <span class="text-6xl text-[#4A5D4E]/20">Prompts</span>
+        </div>
+        <div class="p-10">
+          <h3 class="font-medium text-xl">Full AI Prompts Bundle</h3>
+          <p class="text-sm text-[#6F7C72] mt-2">240+ premium prompts for Mongolian & international brands</p>
+          <div class="mt-10 flex justify-between items-end">
+            <span class="text-3xl">₮180,000</span>
+            <a href="/product/full-prompts-bundle" class="border border-[#4A5D4E] px-8 py-4 text-xs tracking-widest hover:bg-[#4A5D4E] hover:text-white">ХУДАЛДАЖ АВАХ</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#F5F0E8] text-[#172019] group border border-transparent hover:border-[#4A5D4E] transition-all overflow-hidden">
+        <div class="h-96 bg-gray-200 flex items-center justify-center">
+          <span class="text-6xl text-[#4A5D4E]/20">Carousel</span>
+        </div>
+        <div class="p-10">
+          <h3 class="font-medium text-xl">1400 Carousel Bundle</h3>
+          <p class="text-sm text-[#6F7C72] mt-2">Social media ready carousel visuals</p>
+          <div class="mt-10 flex justify-between items-end">
+            <span class="text-3xl">₮95,000</span>
+            <a href="#" class="border border-[#4A5D4E] px-8 py-4 text-xs tracking-widest hover:bg-[#4A5D4E] hover:text-white">ХУДАЛДАЖ АВАХ</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#F5F0E8] text-[#172019] group border border-transparent hover:border-[#4A5D4E] transition-all overflow-hidden">
+        <div class="h-96 bg-gray-200 flex items-center justify-center">
+          <span class="text-6xl text-[#4A5D4E]/20">Images</span>
+        </div>
+        <div class="p-10">
+          <h3 class="font-medium text-xl">Ready-made AI Images</h3>
+          <p class="text-sm text-[#6F7C72] mt-2">High-resolution editorial packs</p>
+          <div class="mt-10 flex justify-between items-end">
+            <span class="text-3xl">₮65,000</span>
+            <a href="#" class="border border-[#4A5D4E] px-8 py-4 text-xs tracking-widest hover:bg-[#4A5D4E] hover:text-white">ХУДАЛДАЖ АВАХ</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer & Sidebar (same as Home - copy from previous response) -->
+</body>
+</html>
